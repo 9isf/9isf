@@ -1,0 +1,23 @@
+{
+  "id": "",
+  "name": "",
+  "font_family": "iconfont",
+  "css_prefix_text": "icon-",
+  "description": "",
+  "glyphs": [
+    {
+      "icon_id": "40794580",
+      "name": "ArrowLeft",
+      "font_class": "ArrowLeft",
+      "unicode": "e60e",
+      "unicode_decimal": 58894
+    },
+    {
+      "icon_id": "40794582",
+      "name": "ArrowRight",
+      "font_class": "ArrowRight",
+      "unicode": "e60f",
+      "unicode_decimal": 58895
+    }
+  ]
+}
