@@ -1,0 +1,6 @@
+name = "9isf"
+compatibility_date = "2026-08-12"
+
+[assets]
+directory = "./"
+not_found_handling = "404-page"
